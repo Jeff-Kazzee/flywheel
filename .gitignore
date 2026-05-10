@@ -1,0 +1,15 @@
+# Output directory — heartbeat reports stay local to each install
+heartbeat-reports/
+*.local.md
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor junk
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
